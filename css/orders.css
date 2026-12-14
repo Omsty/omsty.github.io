@@ -1,0 +1,243 @@
+.orders-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    background-color: #ffffff;
+}
+
+.orders-table th,
+.orders-table td {
+    padding: 14px 12px;
+    border-top: 1px solid #dddddd;
+    border-bottom: 1px solid #dddddd;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.orders-table th {
+    font-weight: 700;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.orders-table th:first-child,
+.orders-table td:first-child,
+.orders-table th:nth-child(4),
+.orders-table td:nth-child(4),
+.orders-table th:nth-child(5),
+.orders-table td:nth-child(5),
+.orders-table th:last-child,
+.orders-table td:last-child {
+    text-align: center;
+}
+
+.orders-status-message {
+    font-size: 16px;
+    color: #555555;
+    margin-top: 16px;
+}
+
+.action-buttons {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon-btn {
+    border: none;
+    background: transparent;
+    padding: 4px 6px;
+    font-size: 18px;
+    color: #222222;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.icon-btn:hover {
+    background-color: #f1eee9;
+    color: tomato;
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+.modal-overlay.hidden {
+    display: none;
+}
+
+.modal-window {
+    width: 100%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.25);
+    padding: 24px 28px;
+}
+
+.modal-window-sm {
+    max-width: 480px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 18px;
+}
+
+.modal-header h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.modal-close {
+    border: none;
+    background: transparent;
+    font-size: 26px;
+    line-height: 1;
+    color: #333333;
+    cursor: pointer;
+    padding: 2px 6px;
+}
+
+.modal-close:hover {
+    color: tomato;
+}
+
+.modal-section-title {
+    margin: 18px 0 10px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.detail-row {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    gap: 12px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.detail-label {
+    font-size: 15px;
+    color: #222222;
+}
+
+.detail-value {
+    font-size: 15px;
+    color: #111111;
+    word-break: break-word;
+}
+
+.modal-comment-box {
+    margin: 6px 0 14px;
+    font-size: 15px;
+    color: #222222;
+}
+
+.modal-total {
+    margin: 16px 0 6px;
+    font-size: 17px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.modal-input,
+.modal-textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #888888;
+    border-radius: 4px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    color: #111111;
+}
+
+.modal-textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.modal-radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.modal-radio-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding-top: 16px;
+    margin-top: 18px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.modal-btn {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 8px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.modal-btn:hover {
+    opacity: 0.9;
+}
+
+.modal-btn-secondary {
+    background-color: #f1eee9;
+    color: #111111;
+}
+
+.modal-btn-save {
+    background-color: #2e8b57;
+    color: #ffffff;
+}
+
+.modal-btn-danger {
+    background-color: #b71c1c;
+    color: #ffffff;
+}
+
+@media (max-width: 600px) {
+    .detail-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .orders-table {
+        font-size: 13px;
+    }
+}

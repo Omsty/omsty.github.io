@@ -1,0 +1,189 @@
+.empty-order-message {
+    font-size: 18px;
+    color: #333333;
+}
+
+.empty-order-message a {
+    color: tomato;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.empty-order-message a:hover {
+    color: #c6361c;
+}
+
+.order-section h2 {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.order-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.order-column h3 {
+    margin: 0 0 22px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #000000;
+}
+
+.order-summary-block {
+    margin-bottom: 24px;
+}
+
+.order-summary-item {
+    margin-bottom: 16px;
+}
+
+.order-summary-label {
+    margin: 0 0 4px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.order-summary-value {
+    margin: 0;
+    font-size: 16px;
+    color: #222222;
+}
+
+.order-total-value {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.order-empty-summary {
+    margin: 0 0 20px;
+    font-size: 16px;
+    color: #555555;
+}
+
+.hidden {
+    display: none;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #111111;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="time"],
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    color: #111111;
+    background-color: #ffffff;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.form-group-checkbox {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-group-checkbox label {
+    margin-bottom: 0;
+    font-size: 15px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.form-group-checkbox input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.form-note {
+    margin: 5px 0 0;
+    font-size: 13px;
+    font-style: italic;
+    color: #444444;
+}
+
+.radio-fieldset {
+    border: none;
+    margin: 0 0 16px;
+    padding: 0;
+}
+
+.radio-fieldset legend {
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #111111;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.radio-option label {
+    font-size: 15px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.form-btn {
+    flex: 1;
+    padding: 12px 20px;
+    border: 1px solid #222222;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #111111;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.form-btn:hover {
+    background-color: #111111;
+    color: #ffffff;
+}
+
+@media (max-width: 800px) {
+    .order-form {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
