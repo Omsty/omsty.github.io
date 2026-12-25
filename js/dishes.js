@@ -8,7 +8,7 @@ const DEFAULT_DISHES = [
         price: 195,
         category: 'soup',
         count: '350 г',
-        image: 'images/menu/soups/gazpacho.jpg',
+        image: 'labs/api/images/menu/soups/gazpacho.jpg',
         kind: 'veg',
     },
     {
@@ -18,7 +18,7 @@ const DEFAULT_DISHES = [
         price: 185,
         category: 'soup',
         count: '330 г',
-        image: 'images/menu/soups/mushroom_soup.jpg',
+        image: 'labs/api/images/menu/soups/mushroom_soup.jpg',
         kind: 'veg',
     },
     {
@@ -28,7 +28,7 @@ const DEFAULT_DISHES = [
         price: 270,
         category: 'soup',
         count: '330 г',
-        image: 'images/menu/soups/norwegian_soup.jpg',
+        image: 'labs/api/images/menu/soups/norwegian_soup.jpg',
         kind: 'fish',
     },
     {
@@ -38,7 +38,7 @@ const DEFAULT_DISHES = [
         price: 375,
         category: 'soup',
         count: '425 г',
-        image: 'images/menu/soups/norwegian_soup.jpg',
+        image: 'labs/api/images/menu/soups/norwegian_soup.jpg',
         kind: 'meat',
     },
     {
@@ -48,7 +48,7 @@ const DEFAULT_DISHES = [
         price: 650,
         category: 'soup',
         count: '500 г',
-        image: 'images/menu/soups/gazpacho.jpg',
+        image: 'labs/api/images/menu/soups/gazpacho.jpg',
         kind: 'fish',
     },
     {
@@ -58,7 +58,7 @@ const DEFAULT_DISHES = [
         price: 330,
         category: 'soup',
         count: '350 г',
-        image: 'images/menu/soups/mushroom_soup.jpg',
+        image: 'labs/api/images/menu/soups/mushroom_soup.jpg',
         kind: 'meat',
     },
     {
@@ -68,7 +68,7 @@ const DEFAULT_DISHES = [
         price: 150,
         category: 'main-course',
         count: '250 г',
-        image: 'images/menu/main_course/friedpotatoeswithmushrooms1.jpg',
+        image: 'labs/api/images/menu/main_course/friedpotatoeswithmushrooms1.jpg',
         kind: 'veg',
     },
     {
@@ -78,7 +78,7 @@ const DEFAULT_DISHES = [
         price: 385,
         category: 'main-course',
         count: '310 г',
-        image: 'images/menu/main_course/lasagna.jpg',
+        image: 'labs/api/images/menu/main_course/lasagna.jpg',
         kind: 'meat',
     },
     {
@@ -88,7 +88,7 @@ const DEFAULT_DISHES = [
         price: 225,
         category: 'main-course',
         count: '280 г',
-        image: 'images/menu/main_course/chickencutletsandmashedpotatoes.jpg',
+        image: 'labs/api/images/menu/main_course/chickencutletsandmashedpotatoes.jpg',
         kind: 'meat',
     },
     {
@@ -98,7 +98,7 @@ const DEFAULT_DISHES = [
         price: 320,
         category: 'main-course',
         count: '270 г',
-        image: 'images/menu/main_course/chickencutletsandmashedpotatoes.jpg',
+        image: 'labs/api/images/menu/main_course/chickencutletsandmashedpotatoes.jpg',
         kind: 'fish',
     },
     {
@@ -108,7 +108,7 @@ const DEFAULT_DISHES = [
         price: 450,
         category: 'main-course',
         count: '470 г',
-        image: 'images/menu/main_course/lasagna.jpg',
+        image: 'labs/api/images/menu/main_course/lasagna.jpg',
         kind: 'veg',
     },
     {
@@ -118,7 +118,7 @@ const DEFAULT_DISHES = [
         price: 340,
         category: 'main-course',
         count: '280 г',
-        image: 'images/menu/main_course/friedpotatoeswithmushrooms1.jpg',
+        image: 'labs/api/images/menu/main_course/friedpotatoeswithmushrooms1.jpg',
         kind: 'fish',
     },
     {
@@ -128,7 +128,7 @@ const DEFAULT_DISHES = [
         price: 330,
         category: 'salad',
         count: '250 г',
-        image: 'images/menu/soups/gazpacho.jpg',
+        image: 'labs/api/images/menu/soups/gazpacho.jpg',
         kind: 'veg',
     },
     {
@@ -138,7 +138,7 @@ const DEFAULT_DISHES = [
         price: 370,
         category: 'salad',
         count: '220 г',
-        image: 'images/menu/main_course/chickencutletsandmashedpotatoes.jpg',
+        image: 'labs/api/images/menu/main_course/chickencutletsandmashedpotatoes.jpg',
         kind: 'meat',
     },
     {
@@ -148,7 +148,7 @@ const DEFAULT_DISHES = [
         price: 350,
         category: 'salad',
         count: '235 г',
-        image: 'images/menu/main_course/lasagna.jpg',
+        image: 'labs/api/images/menu/main_course/lasagna.jpg',
         kind: 'veg',
     },
     {
@@ -158,7 +158,7 @@ const DEFAULT_DISHES = [
         price: 480,
         category: 'salad',
         count: '250 г',
-        image: 'images/menu/soups/norwegian_soup.jpg',
+        image: 'labs/api/images/menu/soups/norwegian_soup.jpg',
         kind: 'fish',
     },
     {
@@ -168,7 +168,7 @@ const DEFAULT_DISHES = [
         price: 280,
         category: 'salad',
         count: '235 г',
-        image: 'images/menu/main_course/friedpotatoeswithmushrooms1.jpg',
+        image: 'labs/api/images/menu/main_course/friedpotatoeswithmushrooms1.jpg',
         kind: 'veg',
     },
     {
@@ -178,7 +178,7 @@ const DEFAULT_DISHES = [
         price: 260,
         category: 'salad',
         count: '235 г',
-        image: 'images/menu/main_course/friedpotatoeswithmushrooms1.jpg',
+        image: 'labs/api/images/menu/main_course/friedpotatoeswithmushrooms1.jpg',
         kind: 'veg',
     },
     {
@@ -188,7 +188,7 @@ const DEFAULT_DISHES = [
         price: 120,
         category: 'drink',
         count: '300 мл',
-        image: 'images/menu/beverages/orangejuice.jpg',
+        image: 'labs/api/images/menu/beverages/orangejuice.jpg',
         kind: 'cold',
     },
     {
@@ -198,7 +198,7 @@ const DEFAULT_DISHES = [
         price: 90,
         category: 'drink',
         count: '300 мл',
-        image: 'images/menu/beverages/applejuice.jpg',
+        image: 'labs/api/images/menu/beverages/applejuice.jpg',
         kind: 'cold',
     },
     {
@@ -208,7 +208,7 @@ const DEFAULT_DISHES = [
         price: 110,
         category: 'drink',
         count: '300 мл',
-        image: 'images/menu/beverages/carrotjuice.jpg',
+        image: 'labs/api/images/menu/beverages/carrotjuice.jpg',
         kind: 'cold',
     },
     {
@@ -218,7 +218,7 @@ const DEFAULT_DISHES = [
         price: 180,
         category: 'drink',
         count: '300 мл',
-        image: 'images/menu/beverages/carrotjuice.jpg',
+        image: 'labs/api/images/menu/beverages/carrotjuice.jpg',
         kind: 'hot',
     },
     {
@@ -228,7 +228,7 @@ const DEFAULT_DISHES = [
         price: 100,
         category: 'drink',
         count: '300 мл',
-        image: 'images/menu/beverages/applejuice.jpg',
+        image: 'labs/api/images/menu/beverages/applejuice.jpg',
         kind: 'hot',
     },
     {
@@ -238,7 +238,7 @@ const DEFAULT_DISHES = [
         price: 90,
         category: 'drink',
         count: '300 мл',
-        image: 'images/menu/beverages/orangejuice.jpg',
+        image: 'labs/api/images/menu/beverages/orangejuice.jpg',
         kind: 'hot',
     },
     {
@@ -248,7 +248,7 @@ const DEFAULT_DISHES = [
         price: 220,
         category: 'dessert',
         count: '300 гр',
-        image: 'images/menu/main_course/lasagna.jpg',
+        image: 'labs/api/images/menu/main_course/lasagna.jpg',
         kind: 'medium',
     },
     {
@@ -258,7 +258,7 @@ const DEFAULT_DISHES = [
         price: 240,
         category: 'dessert',
         count: '125 гр',
-        image: 'images/menu/soups/norwegian_soup.jpg',
+        image: 'labs/api/images/menu/soups/norwegian_soup.jpg',
         kind: 'small',
     },
     {
@@ -268,7 +268,7 @@ const DEFAULT_DISHES = [
         price: 260,
         category: 'dessert',
         count: '125 гр',
-        image: 'images/menu/soups/mushroom_soup.jpg',
+        image: 'labs/api/images/menu/soups/mushroom_soup.jpg',
         kind: 'small',
     },
     {
@@ -278,7 +278,7 @@ const DEFAULT_DISHES = [
         price: 270,
         category: 'dessert',
         count: '140 гр',
-        image: 'images/menu/soups/mushroom_soup.jpg',
+        image: 'labs/api/images/menu/soups/mushroom_soup.jpg',
         kind: 'small',
     },
     {
@@ -288,7 +288,7 @@ const DEFAULT_DISHES = [
         price: 410,
         category: 'dessert',
         count: '350 гр',
-        image: 'images/menu/main_course/friedpotatoeswithmushrooms1.jpg',
+        image: 'labs/api/images/menu/main_course/friedpotatoeswithmushrooms1.jpg',
         kind: 'medium',
     },
     {
@@ -298,7 +298,7 @@ const DEFAULT_DISHES = [
         price: 650,
         category: 'dessert',
         count: '700 гр',
-        image: 'images/menu/main_course/lasagna.jpg',
+        image: 'labs/api/images/menu/main_course/lasagna.jpg',
         kind: 'large',
     },
 ];

@@ -18,7 +18,7 @@ function normalizeImageUrl(imagePath, fromServer) {
     }
     if (fromServer) {
         const cleanPath = imagePath.startsWith('/') ? imagePath.slice(1) : imagePath;
-        return `${API_URL}/${cleanPath}`;
+        return `${API_URL}/labs/api/${cleanPath}?api_key=${encodeURIComponent(API_KEY)}`;
     }
     return imagePath;
 }
